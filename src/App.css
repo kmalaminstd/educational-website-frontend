@@ -1,0 +1,225 @@
+.hero {
+  background: url('https://via.placeholder.com/1600x500') no-repeat center center;
+  background-size: cover;
+}
+
+.card-footer button {
+  transition: transform 0.2s;
+}
+
+.card-footer button:hover {
+  transform: scale(1.05);
+}
+
+.page-loader{
+    min-height: 100vh;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999999;
+}
+
+/* ===== ALT WATCH COURSE (LAYOUT SAFE) ===== */
+
+.watch-alt-wrapper {
+  background: #f8fafc;
+}
+
+/* VIDEO */
+.watch-alt-video-card {
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.watch-alt-video {
+  width: 100%;
+  height: auto;
+  max-height: 460px;
+}
+
+/* INFO */
+.watch-alt-info h4 {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.watch-alt-info p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* MODULES CARD */
+.watch-alt-modules-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* MODULE */
+.watch-alt-module {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.watch-alt-module-title {
+  background: #265367;
+  color: #fff;
+  padding: 8px 12px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* LESSON */
+.watch-alt-lesson {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: #fff;
+  border-top: 1px solid #f1f5f9;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.watch-alt-lesson:hover {
+  background: #f8fafc;
+}
+
+.watch-alt-lesson p {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.watch-alt-lesson small {
+  color: #64748b;
+}
+
+.watch-alt-icon {
+  color: #265367;
+}
+
+.watch-alt-done {
+  color: #16a34a;
+}
+
+/* ACTIVE */
+.watch-alt-lesson.active {
+  background: #e0f2fe;
+  border-left: 4px solid #265367;
+}
+
+/* MOBILE SAFE */
+@media (max-width: 768px) {
+  .watch-alt-video {
+    max-height: 280px;
+  }
+}
+
+
+/* ===== DASHBOARD SAFE COURSE DETAILS ===== */
+
+.ecdd-wrapper {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+/* HEADER */
+.ecdd-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 12px;
+}
+
+.ecdd-header h4 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.ecdd-header p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.ecdd-badge {
+  font-size: 0.75rem;
+}
+
+/* PROGRESS */
+.ecdd-progress {
+  margin: 14px 0;
+}
+
+/* MODULES */
+.ecdd-modules h6 {
+  font-weight: 600;
+}
+
+/* MODULE CARD */
+.ecdd-module {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.ecdd-module-title {
+  background: #f1f5f9;
+  padding: 8px 12px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+/* LESSON ROW */
+.ecdd-lesson {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 0.85rem;
+}
+
+.ecdd-lesson span {
+  flex-grow: 1;
+}
+
+.ecdd-lesson.completed svg {
+  color: #16a34a;
+}
+
+.ecdd-lesson.active {
+  background: #e0f2fe;
+}
+
+.ecdd-lesson.locked {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* BUTTONS */
+.ecdd-lesson .btn {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .ecdd-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}

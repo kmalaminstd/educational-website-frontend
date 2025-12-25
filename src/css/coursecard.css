@@ -1,0 +1,39 @@
+.course-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.course-img {
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.course-card:hover .course-img {
+  transform: scale(1.05);
+}
+
+.course-card .card-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.course-card .card-text {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.course-card .btn-primary {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.course-card .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,123,255,0.3);
+}

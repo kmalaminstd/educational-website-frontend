@@ -1,0 +1,28 @@
+/* Module hover effect */
+.accordion-button:not(.collapsed) {
+  background-color: #f8f9fa;
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+.accordion-button:hover {
+  background-color: #e9ecef;
+}
+
+/* Lesson item hover */
+.accordion-body div:hover {
+  background-color: rgba(0,123,255,0.05);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Hero image shadow */
+img {
+  object-fit: cover;
+}
+
+/* Price badge styling */
+.badge {
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+}

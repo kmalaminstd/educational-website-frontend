@@ -1,0 +1,88 @@
+/* ===== ACCOUNT RESTRICTED PAGE ===== */
+
+.ar-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.ar-card {
+  background: #ffffff;
+  border-radius: 14px;
+  max-width: 420px;
+  width: 100%;
+  padding: 28px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* ICON */
+.ar-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin: 0 auto 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+}
+
+.ar-icon.warning {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+.ar-icon.danger {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* TEXT */
+.ar-card h4 {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.ar-card p {
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+/* INFO BOX */
+.ar-info-box {
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 0.85rem;
+  margin: 14px 0;
+  color: #334155;
+}
+
+/* ACTIONS */
+.ar-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+.ar-actions .btn {
+  font-size: 0.8rem;
+}
+
+/* FOOTER */
+.ar-footer-text {
+  display: block;
+  margin-top: 14px;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+  .ar-card {
+    padding: 22px;
+  }
+}
